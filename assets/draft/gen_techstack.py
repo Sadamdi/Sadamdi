@@ -30,7 +30,7 @@ def fetch(u):
 W,H=900,300; N=len(CATS); SLOT=4; CYC=N*SLOT
 pct=lambda s:100*s/CYC
 fi,ho,fo=pct(.35),pct(SLOT-.35),pct(SLOT)
-out=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tech stack: '+'; '.join(c[0]+': '+', '.join(n for n,_ in c[2]) for c in CATS)+'">',
+out=[f'<svg width="{W}" height="{H}" viewBox="0 0 {W} {H}" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Tech stack: '+__import__('html').escape('; '.join(c[0]+': '+', '.join(n for n,_ in c[2]) for c in CATS))+'">',
  '<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#0d1117"/><stop offset="100%" stop-color="#111a2b"/></linearGradient></defs>',
  '<style>',f'@keyframes f{{0%{{opacity:0}}{fi:.2f}%,{ho:.2f}%{{opacity:1}}{fo:.2f}%,100%{{opacity:0}}}}',
  '@keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}',
