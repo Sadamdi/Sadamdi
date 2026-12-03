@@ -25,11 +25,14 @@ jobs:
             output/github-snake-dark.svg?palette=github-dark&color_snake=#2dd4bf&color_dots=#161b22,#0e4f47,#14806f,#1fb39b,#2dd4bf
 
       - name: Generate stats, languages and activity cards
-        run: python .github/scripts/cards.py
+        run: sudo chown -R "$(id -u)":"$(id -g)" output && python .github/scripts/cards.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           GH_USER: ${{ github.repository_owner }}
           OUT_DIR: output
+
+      - name: Make output writable
+        run: sudo chown -R "$(id -u)":"$(id -g)" output || true
 
       - name: Push cards to output branch
         uses: crazy-max/ghaction-github-pages@v4
