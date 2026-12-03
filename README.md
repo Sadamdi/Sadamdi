@@ -2,7 +2,7 @@
 
 <img src="https://raw.githubusercontent.com/Sadamdi/Sadamdi/main/assets/header.svg" width="100%" alt="header" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=00ADD8&center=true&vCenter=true&width=740&lines=Lagi+bangun+Soko+%26+Kelilink+dari+sisi+backend;Ngoprek+Node.js%2C+Go%2C+microservice+sejak+SMA;Lead+GDGOC+UIN+Malang+2026%2F2027;Kadang+backend%2C+kadang+mobile%2C+sisanya+anime+%26+game" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&duration=2800&pause=1200&color=00ADD8&center=true&vCenter=true&width=740&lines=Lagi+bangun+Soko+%26+Kelilink+dari+sisi+backend;Ngoprek+Node.js%2C+Go%2C+microservice+sejak+SMA;Ngerakit+AI+agent+tool+calling+buat+web+HIMATIF;Lead+GDGOC+UIN+Malang+2026%2F2027;Kadang+backend%2C+kadang+mobile%2C+sisanya+anime+%26+game" alt="Typing SVG" />
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sulthan-adam-rahmadi/)
 [![Gmail](https://img.shields.io/badge/Email-sultanadamr%40gmail.com-c14438?style=flat-square&logo=gmail&logoColor=white)](mailto:sultanadamr@gmail.com)
@@ -21,7 +21,7 @@ Mahasiswa Teknik Informatika di UIN Maulana Malik Ibrahim Malang, dan sehari-har
 
 - 🧩 Suka masalah yang butuh desain sistem: auth, RBAC, integrasi antar service, sampai desain database
 - 🌐 **Lead GDGOC UIN Malang 2026/2027**, sebelumnya developer & speaker di GDGOC dan **Mocap (Mobile Community All Platform)**
-- 🤖 Bikin AI agent berbasis tool calling (Gemini + OpenAI): 40 tool, dengan kontrol akses berlapis biar agent nggak bisa lewat dari izin usernya
+- 🤖 AI agent tool calling (Gemini + OpenAI) untuk website HIMATIF: 40 tool, tiap aksi dicek ke izin user
 - ⭐ **Google Student Ambassador (GSA) 2025** angkatan pertama — 800 terpilih dari ~12.000 pendaftar
 - 📬 Kalau mau diskusi Go, Node.js, arsitektur backend, atau Flutter, gas kontak lewat [Email](mailto:sultanadamr@gmail.com) atau [LinkedIn](https://www.linkedin.com/in/sulthan-adam-rahmadi/)
 
@@ -89,7 +89,7 @@ Contact    : sultanadamr@gmail.com
 | 🎓 [HMPS HIMATIF Encoder](https://github.com/Sadamdi/hmps) | Platform informasi resmi HIMATIF Encoder, UIN Malang, dari nol sampai Production. | Owner, PM & Full-stack Dev | React, TypeScript, Express, MongoDB |
 | 🛒 [GDGOC E-Commerce](https://github.com/Sadamdi/GDGOC-Ecommerce) | E-commerce buat Study Jam 2026, GDGOC UIN Malang. | PM & Backend Dev | Go, React, MongoDB Atlas |
 | 🍲 [SIPGN-BGN](https://github.com/Sadamdi/BGN) | Sistem monitoring program Makan Bergizi Gratis skala nasional. | PM & Developer | React, AntD, Express, Prisma, PostgreSQL, Redis |
-| 🏪 [SekitarKampus](https://github.com/Sadamdi/SekitarKampus) | Direktori UMKM sekitar kampus, proyek Lomba MIA 2025. | Owner & Lead Dev | React, Leaflet, Fuse.js, Zustand |
+| 🏪 [SekitarKampus](https://github.com/Sadamdi/SekitarKampus) | Direktori UMKM sekitar kampus, proyek Lomba MIA 2025. [Live demo](https://sadamdi.github.io/SekitarKampus/) | Owner & Lead Dev | React, Leaflet, Fuse.js, Zustand |
 | 💼 [TalentHub](https://github.com/Sadamdi/TalentHub) | Platform talent management buat pencari kerja & perusahaan. | Backend & Mobile Dev | Node.js, Express, MongoDB, Flutter |
 | 📍 **Kelilink** 🔒 | Backend LBS buat pedagang keliling & konsumen: 15 modul / 85 endpoint, pencarian berbasis radius dengan PostGIS, realtime tracking & chat via Socket.IO. | Backend Engineer | TypeScript, Express, Prisma, PostgreSQL + PostGIS, Socket.IO |
 | 🔧 [Bengkel Service API](https://github.com/Sadamdi/DOT_Challenge) | REST API catatan servis kendaraan, technical challenge DOT Malang 2026. | Developer | NestJS, Prisma, PostgreSQL, JWT, Swagger |
