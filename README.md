@@ -174,6 +174,12 @@ Contact    : sultanadamr@gmail.com
   <img width="100%" alt="Contribution activity" src="https://raw.githubusercontent.com/Sadamdi/Sadamdi/output/activity-dark.svg" />
 </picture>
 
+<div align="center">
+
+<a href="https://git-wrapped.com/2026/Sadamdi"><img width="70%" alt="Sadamdi GitHub Wrapped 2026" src="https://git-wrapped.com/api/github/wrapped-card?username=Sadamdi&theme=0" /></a>
+
+</div>
+
 ### 🐍 Contribution Snake
 
 <picture>
